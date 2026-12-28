@@ -19,7 +19,14 @@ Current version: 1.1
 
 Screenshots:
 
-<img width="617" height="426" alt="image" src="https://github.com/user-attachments/assets/3ee86f99-d09c-43b4-b454-574af91cda5c" />
+**LEGACY**
+
+<img width="617" height="426" alt="image" src="https://github.com/user-attachments/assets/66a6093a-3d0f-4dc6-9932-9e15d2a5c863" />
+
+**NEW**
+
+<img width="978" height="649" alt="image" src="https://github.com/user-attachments/assets/144218e0-fa44-4c1b-a13e-be0f1b0b9032" />
+
 
 
 Installation
