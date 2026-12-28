@@ -1,4 +1,4 @@
-WinPAD <img width="500" height="500" alt="WinPAD-TP" src="https://github.com/user-attachments/assets/d8390464-7a2d-4598-b2d6-2cee046db678" />
+WinPAD 
 
 
 A simple Windows text editor.
