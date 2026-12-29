@@ -21,7 +21,8 @@ Screenshots:
 
 **LEGACY**
 
-<img width="617" height="426" alt="image" src="https://github.com/user-attachments/assets/66a6093a-3d0f-4dc6-9932-9e15d2a5c863" />
+<img width="733" height="579" alt="image" src="https://github.com/user-attachments/assets/971d7bd9-b514-4afe-889e-b9145db3db93" />
+
 
 **NEW**
 
