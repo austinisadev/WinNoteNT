@@ -1,10 +1,10 @@
-# Contributing to WinPAD
+# Contributing to WinNoteNT
 
-Thanks for wanting to mess with WinPAD.
+Thanks for wanting to mess with WinNoteNT.
 
 ## Setup
 1. Clone the repo and open `HelloApp.sln` in Visual Studio (VB.NET / WinForms, .NET 10).
-2. Close any running `WinPAD.exe` process before rebuilding so MSBuild doesn't hit file locks.
+2. Close any running `WinNoteNT.exe` process before rebuilding so MSBuild doesn't hit file locks.
 3. Run **Build -> Rebuild Solution** (`Ctrl+Shift+B`).
 
 ## Making Changes
