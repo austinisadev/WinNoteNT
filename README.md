@@ -15,7 +15,7 @@ About section
 Simple and easy-to-use interface
 Version
 
-Current version: 1.1
+Current version: 1.2
 
 Screenshots:
 
