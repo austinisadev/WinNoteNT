@@ -1,11 +1,11 @@
-# WinPAD <img width="30" height="30" alt="WinPAD(3)" src="https://github.com/user-attachments/assets/a71f29ee-537c-4217-9e9a-ee016d6e7ab7" />
+# WinNoteNT <img width="30" height="30" alt="WinPAD(3)" src="https://github.com/user-attachments/assets/a71f29ee-537c-4217-9e9a-ee016d6e7ab7" />
 
 
 
 
 A simple Windows text editor.
 
-WinPAD is a lightweight text editor with a familiar Windows-style interface. It provides the basic tools needed to create, open, and save text files.
+WinNoteNT is a lightweight text editor with a familiar Windows-style interface. It provides the basic tools needed to create, open, and save text files.
 
 Features
 Open text files
@@ -31,7 +31,7 @@ Screenshots:
 
 Installation
 
-Download the latest version from the Releases page and run WinPAD.
+Download the latest version from the Releases page and run WinNoteNT.
 
 License
 
