@@ -1,4 +1,6 @@
-﻿Imports Microsoft.VisualBasic.ApplicationServices
+' ARCHIVED FOR NOW - WILL NOT BE UPDATED EXCEPT IN EXTREME CASES!!!
+
+Imports Microsoft.VisualBasic.ApplicationServices
 
 Namespace My
     ' The following events are available for MyApplication:
