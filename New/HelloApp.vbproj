@@ -1,4 +1,6 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+' ARCHIVED FOR NOW - WILL NOT BE UPDATED EXCEPT IN EXTREME CASES!!!
+
+ <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
