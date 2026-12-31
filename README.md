@@ -16,12 +16,13 @@ A simple, lightweight text editor for Microsoft Windows with a familiar interfac
 * File printing!
 
 ## Version
-**Current version:** 1.2
+**New version:** 1.4
+**Legacy version:** 0.6 (Beta)
 
 ## Screenshots
 
 ### LEGACY
-> *Note: LEGACY is much more unstable and laggy than the modern version.*
+> *Note: Legacy is much more unstable and laggy than the modern version.*
 
 <img width="700" alt="WinNoteNT Legacy" src="https://github.com/user-attachments/assets/1d23eb0b-4ae3-4e84-a488-132e79435861" />
 
