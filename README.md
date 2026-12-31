@@ -1,7 +1,6 @@
-# <img src="https://github.com/user-attachments/assets/90d2971b-cb1f-4f96-aac6-889ef5219772" alt="WinNoteNT" width="600" />
-
-
-
+<p align="center">
+  <img width="400" alt="win" src="https://github.com/user-attachments/assets/90d2971b-cb1f-4f96-aac6-889ef5219772" />
+</p>
 
 
 
