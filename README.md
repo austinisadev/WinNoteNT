@@ -4,14 +4,16 @@
 
 ---
 
-A simple, lightweight Windows text editor with a familiar interface. WinNoteNT provides the essential tools needed to create, open, and save text files.
+A simple, lightweight text editor for Microsoft Windows with a familiar interface. WinNoteNT provides the essential tools needed to create, open, and save text files.
 
 ## Features
-* Open text files
-* Save files
-* Save As to create a new file
-* About section
-* Simple, easy-to-use interface
+* Open text files!
+* Save files!
+* Save As to create a new file!
+* About section!
+* Simple, easy-to-use interface!
+* (.RTF) Support to save formatting!
+* File printing!
 
 ## Version
 **Current version:** 1.2
