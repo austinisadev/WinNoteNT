@@ -1,4 +1,5 @@
-# WinNoteNT <img width="30" height="30" alt="WinPAD(3)" src="https://github.com/user-attachments/assets/a71f29ee-537c-4217-9e9a-ee016d6e7ab7" />
+# WinNoteNT <img width="1800" height="512" alt="win" src="https://github.com/user-attachments/assets/90d2971b-cb1f-4f96-aac6-889ef5219772" />
+
 
 
 
