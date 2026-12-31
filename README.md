@@ -19,9 +19,10 @@ Current version: 1.2
 
 Screenshots:
 
-**LEGACY**
+**LEGACY (keep in mind LEGACY is much more unstable/laggy then modern)**
 
-<img width="733" height="579" alt="image" src="https://github.com/user-attachments/assets/971d7bd9-b514-4afe-889e-b9145db3db93" />
+<img width="1088" height="829" alt="image" src="https://github.com/user-attachments/assets/1d23eb0b-4ae3-4e84-a488-132e79435861" />
+
 
 
 **NEW**
