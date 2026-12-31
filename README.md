@@ -17,6 +17,7 @@ A simple, lightweight text editor for Microsoft Windows with a familiar interfac
 
 ## Version
 **New version:** 1.4
+
 **Legacy version:** 0.6 (Beta)
 
 ## Screenshots
