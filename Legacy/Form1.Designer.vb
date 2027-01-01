@@ -111,41 +111,41 @@ Partial Class Form1
         ' 
         NewFileToolStripMenuItem.Name = "NewFileToolStripMenuItem"
         NewFileToolStripMenuItem.ShortcutKeys = Keys.Control Or Keys.N
-        NewFileToolStripMenuItem.Size = New Size(186, 22)
+        NewFileToolStripMenuItem.Size = New Size(206, 22)
         NewFileToolStripMenuItem.Text = "New File"
         ' 
         ' OpenToolStripMenuItem
         ' 
         OpenToolStripMenuItem.Name = "OpenToolStripMenuItem"
         OpenToolStripMenuItem.ShortcutKeys = Keys.Control Or Keys.O
-        OpenToolStripMenuItem.Size = New Size(186, 22)
+        OpenToolStripMenuItem.Size = New Size(206, 22)
         OpenToolStripMenuItem.Text = "Open"
         ' 
         ' SaveToolStripMenuItem
         ' 
         SaveToolStripMenuItem.Name = "SaveToolStripMenuItem"
         SaveToolStripMenuItem.ShortcutKeys = Keys.Control Or Keys.S
-        SaveToolStripMenuItem.Size = New Size(186, 22)
+        SaveToolStripMenuItem.Size = New Size(206, 22)
         SaveToolStripMenuItem.Text = "Save"
         ' 
         ' SaveAsToolStripMenuItem
         ' 
         SaveAsToolStripMenuItem.Name = "SaveAsToolStripMenuItem"
         SaveAsToolStripMenuItem.ShortcutKeys = Keys.Control Or Keys.Shift Or Keys.S
-        SaveAsToolStripMenuItem.Size = New Size(186, 22)
+        SaveAsToolStripMenuItem.Size = New Size(206, 22)
         SaveAsToolStripMenuItem.Text = "Save As"
         ' 
         ' PrintToolStripMenuItem
         ' 
         PrintToolStripMenuItem.Name = "PrintToolStripMenuItem"
         PrintToolStripMenuItem.ShortcutKeys = Keys.Control Or Keys.P
-        PrintToolStripMenuItem.Size = New Size(186, 22)
+        PrintToolStripMenuItem.Size = New Size(206, 22)
         PrintToolStripMenuItem.Text = "Print"
         ' 
         ' ExitToolStripMenuItem
         ' 
         ExitToolStripMenuItem.Name = "ExitToolStripMenuItem"
-        ExitToolStripMenuItem.Size = New Size(186, 22)
+        ExitToolStripMenuItem.Size = New Size(206, 22)
         ExitToolStripMenuItem.Text = "Exit"
         ' 
         ' EditToolStripMenuItem
@@ -250,13 +250,13 @@ Partial Class Form1
         ' WordWrapToolStripMenuItem
         ' 
         WordWrapToolStripMenuItem.Name = "WordWrapToolStripMenuItem"
-        WordWrapToolStripMenuItem.Size = New Size(180, 22)
+        WordWrapToolStripMenuItem.Size = New Size(137, 22)
         WordWrapToolStripMenuItem.Text = "Word Wrap"
         ' 
         ' ImportFontToolStripMenuItem
         ' 
         ImportFontToolStripMenuItem.Name = "ImportFontToolStripMenuItem"
-        ImportFontToolStripMenuItem.Size = New Size(180, 22)
+        ImportFontToolStripMenuItem.Size = New Size(137, 22)
         ImportFontToolStripMenuItem.Text = "Import Font"
         ' 
         ' HelpToolStripMenuItem
@@ -342,7 +342,7 @@ Partial Class Form1
         btnBold.BackgroundImageLayout = ImageLayout.Zoom
         btnBold.FlatAppearance.BorderSize = 0
         btnBold.FlatStyle = FlatStyle.Flat
-        btnBold.Font = New Font("Segoe UI", 9.0F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        btnBold.Font = New Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         btnBold.Location = New Point(350, 27)
         btnBold.Name = "btnBold"
         btnBold.Size = New Size(30, 23)
@@ -356,7 +356,7 @@ Partial Class Form1
         btnItalic.BackgroundImageLayout = ImageLayout.Zoom
         btnItalic.FlatAppearance.BorderSize = 0
         btnItalic.FlatStyle = FlatStyle.Flat
-        btnItalic.Font = New Font("Segoe UI Semibold", 9.0F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
+        btnItalic.Font = New Font("Segoe UI Semibold", 9F, FontStyle.Bold Or FontStyle.Italic, GraphicsUnit.Point, CByte(0))
         btnItalic.Location = New Point(386, 27)
         btnItalic.Name = "btnItalic"
         btnItalic.Size = New Size(30, 23)
@@ -381,7 +381,7 @@ Partial Class Form1
         btnUnderline.BackgroundImageLayout = ImageLayout.Zoom
         btnUnderline.FlatAppearance.BorderSize = 0
         btnUnderline.FlatStyle = FlatStyle.Flat
-        btnUnderline.Font = New Font("Segoe UI", 9.0F, FontStyle.Bold Or FontStyle.Underline, GraphicsUnit.Point, CByte(0))
+        btnUnderline.Font = New Font("Segoe UI", 9F, FontStyle.Bold Or FontStyle.Underline, GraphicsUnit.Point, CByte(0))
         btnUnderline.Location = New Point(412, 27)
         btnUnderline.Name = "btnUnderline"
         btnUnderline.Size = New Size(30, 23)
@@ -395,7 +395,7 @@ Partial Class Form1
         Button2.BackgroundImageLayout = ImageLayout.Zoom
         Button2.FlatAppearance.BorderSize = 0
         Button2.FlatStyle = FlatStyle.Flat
-        Button2.Font = New Font("Segoe UI", 9.0F, FontStyle.Bold Or FontStyle.Underline, GraphicsUnit.Point, CByte(0))
+        Button2.Font = New Font("Segoe UI", 9F, FontStyle.Bold Or FontStyle.Underline, GraphicsUnit.Point, CByte(0))
         Button2.Location = New Point(314, 27)
         Button2.Name = "Button2"
         Button2.Size = New Size(30, 23)
@@ -409,7 +409,7 @@ Partial Class Form1
         Button3.BackgroundImageLayout = ImageLayout.Zoom
         Button3.FlatAppearance.BorderSize = 0
         Button3.FlatStyle = FlatStyle.Flat
-        Button3.Font = New Font("Segoe UI", 9.0F, FontStyle.Bold Or FontStyle.Underline, GraphicsUnit.Point, CByte(0))
+        Button3.Font = New Font("Segoe UI", 9F, FontStyle.Bold Or FontStyle.Underline, GraphicsUnit.Point, CByte(0))
         Button3.Location = New Point(278, 27)
         Button3.Name = "Button3"
         Button3.Size = New Size(30, 23)
@@ -434,7 +434,7 @@ Partial Class Form1
         btnCopy.BackgroundImageLayout = ImageLayout.Zoom
         btnCopy.FlatAppearance.BorderSize = 0
         btnCopy.FlatStyle = FlatStyle.Flat
-        btnCopy.Font = New Font("Segoe UI", 9.0F, FontStyle.Bold Or FontStyle.Underline, GraphicsUnit.Point, CByte(0))
+        btnCopy.Font = New Font("Segoe UI", 9F, FontStyle.Bold Or FontStyle.Underline, GraphicsUnit.Point, CByte(0))
         btnCopy.Location = New Point(474, 27)
         btnCopy.Name = "btnCopy"
         btnCopy.Size = New Size(30, 23)
@@ -448,7 +448,7 @@ Partial Class Form1
         btnCut.BackgroundImageLayout = ImageLayout.Zoom
         btnCut.FlatAppearance.BorderSize = 0
         btnCut.FlatStyle = FlatStyle.Flat
-        btnCut.Font = New Font("Segoe UI", 9.0F, FontStyle.Bold Or FontStyle.Underline, GraphicsUnit.Point, CByte(0))
+        btnCut.Font = New Font("Segoe UI", 9F, FontStyle.Bold Or FontStyle.Underline, GraphicsUnit.Point, CByte(0))
         btnCut.Location = New Point(546, 27)
         btnCut.Name = "btnCut"
         btnCut.Size = New Size(30, 23)
@@ -462,7 +462,7 @@ Partial Class Form1
         btnRedo.BackgroundImageLayout = ImageLayout.Zoom
         btnRedo.FlatAppearance.BorderSize = 0
         btnRedo.FlatStyle = FlatStyle.Flat
-        btnRedo.Font = New Font("Segoe UI", 9.0F, FontStyle.Bold Or FontStyle.Underline, GraphicsUnit.Point, CByte(0))
+        btnRedo.Font = New Font("Segoe UI", 9F, FontStyle.Bold Or FontStyle.Underline, GraphicsUnit.Point, CByte(0))
         btnRedo.Location = New Point(617, 27)
         btnRedo.Name = "btnRedo"
         btnRedo.Size = New Size(30, 23)
@@ -476,7 +476,7 @@ Partial Class Form1
         btnPaste.BackgroundImageLayout = ImageLayout.Zoom
         btnPaste.FlatAppearance.BorderSize = 0
         btnPaste.FlatStyle = FlatStyle.Flat
-        btnPaste.Font = New Font("Segoe UI", 9.0F, FontStyle.Bold Or FontStyle.Underline, GraphicsUnit.Point, CByte(0))
+        btnPaste.Font = New Font("Segoe UI", 9F, FontStyle.Bold Or FontStyle.Underline, GraphicsUnit.Point, CByte(0))
         btnPaste.Location = New Point(510, 27)
         btnPaste.Name = "btnPaste"
         btnPaste.Size = New Size(30, 23)
@@ -490,7 +490,7 @@ Partial Class Form1
         btnZoomIn.BackgroundImageLayout = ImageLayout.Zoom
         btnZoomIn.FlatAppearance.BorderSize = 0
         btnZoomIn.FlatStyle = FlatStyle.Flat
-        btnZoomIn.Font = New Font("Segoe UI", 9.0F, FontStyle.Bold Or FontStyle.Underline, GraphicsUnit.Point, CByte(0))
+        btnZoomIn.Font = New Font("Segoe UI", 9F, FontStyle.Bold Or FontStyle.Underline, GraphicsUnit.Point, CByte(0))
         btnZoomIn.Location = New Point(653, 27)
         btnZoomIn.Name = "btnZoomIn"
         btnZoomIn.Size = New Size(30, 23)
@@ -504,7 +504,7 @@ Partial Class Form1
         btnZoomOut.BackgroundImageLayout = ImageLayout.Zoom
         btnZoomOut.FlatAppearance.BorderSize = 0
         btnZoomOut.FlatStyle = FlatStyle.Flat
-        btnZoomOut.Font = New Font("Segoe UI", 9.0F, FontStyle.Bold Or FontStyle.Underline, GraphicsUnit.Point, CByte(0))
+        btnZoomOut.Font = New Font("Segoe UI", 9F, FontStyle.Bold Or FontStyle.Underline, GraphicsUnit.Point, CByte(0))
         btnZoomOut.Location = New Point(689, 27)
         btnZoomOut.Name = "btnZoomOut"
         btnZoomOut.Size = New Size(30, 23)
@@ -518,7 +518,7 @@ Partial Class Form1
         Button4.BackgroundImageLayout = ImageLayout.Zoom
         Button4.FlatAppearance.BorderSize = 0
         Button4.FlatStyle = FlatStyle.Flat
-        Button4.Font = New Font("Segoe UI", 9.0F, FontStyle.Bold Or FontStyle.Underline, GraphicsUnit.Point, CByte(0))
+        Button4.Font = New Font("Segoe UI", 9F, FontStyle.Bold Or FontStyle.Underline, GraphicsUnit.Point, CByte(0))
         Button4.Location = New Point(581, 27)
         Button4.Name = "Button4"
         Button4.Size = New Size(30, 23)
@@ -532,7 +532,7 @@ Partial Class Form1
         Button5.BackgroundImageLayout = ImageLayout.Zoom
         Button5.FlatAppearance.BorderSize = 0
         Button5.FlatStyle = FlatStyle.Flat
-        Button5.Font = New Font("Segoe UI", 9.0F, FontStyle.Bold Or FontStyle.Underline, GraphicsUnit.Point, CByte(0))
+        Button5.Font = New Font("Segoe UI", 9F, FontStyle.Bold Or FontStyle.Underline, GraphicsUnit.Point, CByte(0))
         Button5.Location = New Point(440, 27)
         Button5.Name = "Button5"
         Button5.Size = New Size(30, 23)
@@ -579,6 +579,7 @@ Partial Class Form1
         Controls.Add(MenuStrip1)
         Icon = CType(resources.GetObject("$this.Icon"), Icon)
         MainMenuStrip = MenuStrip1
+        MinimumSize = New Size(1102, 836)
         Name = "Form1"
         Text = "WinNoteNT"
         MenuStrip1.ResumeLayout(False)
