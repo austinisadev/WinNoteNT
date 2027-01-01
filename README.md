@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="600" alt="WinNoteNT - The notepad, kept simple." src="https://github.com/user-attachments/assets/0ad580e3-f1ee-441c-89f2-98d0caea5f8d" />
+  <img width="700" alt="asdfadfssdasd" src="https://github.com/user-attachments/assets/57d46d44-9d13-4cb3-aa6b-4ff6b459494a" />
 </p>
 
 ---
