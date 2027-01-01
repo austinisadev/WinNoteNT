@@ -29,8 +29,8 @@ A simple, lightweight text editor for Microsoft Windows with a familiar interfac
 ## Installation
 Download the latest version from the Releases page and run `WinNoteNT`.
 
-## Bugs
-Bugs are expected! If you find one, please report it to me on Discord: **@austincooltech**
+## Bugs & Issues
+Since this is my first ever project, bugs ARE expected. If you find one, please report it to me on Discord: **@austincooltech**
 
 ## License
 This project is licensed under the **GNU General Public License v3.0 (GPLv3)**. See the [LICENSE](LICENSE) file for details.
