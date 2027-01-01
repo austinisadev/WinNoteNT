@@ -16,19 +16,11 @@ A simple, lightweight text editor for Microsoft Windows with a familiar interfac
 * File printing!
 
 ## Version
-**New version:** 1.4
+**WinNoteNT:** 1.1 (Release)
 
-**Legacy version:** 0.6 (Beta)
+## Screenshot
+<img width="1088" height="750" alt="image" src="https://github.com/user-attachments/assets/f990a480-8fbf-44c0-ae1a-ad66b390e935" />
 
-## Screenshots
-
-### LEGACY
-> *Note: Legacy is much more unstable and laggy than the modern version.*
-
-<img width="700" alt="WinNoteNT Legacy" src="https://github.com/user-attachments/assets/1d23eb0b-4ae3-4e84-a488-132e79435861" />
-
-### NEW
-<img width="700" alt="WinNoteNT Modern" src="https://github.com/user-attachments/assets/144218e0-fa44-4c1b-a13e-be0f1b0b9032" />
 
 ## Installation
 Download the latest version from the Releases page and run `WinNoteNT`.
