@@ -1,14 +1,15 @@
-﻿' 2026 WinPAD Team - All Rights Reserved
+﻿' 2026 WinNoteNT Team & AustinTechNT - All Rights Reserved
 ' 
 ' Created by AustinTechNT
 ' Contributors: NothingOrNoLabs
 ' Last updated 12/28/2026
-' Version 1.0 (RELEASED WOOHOO!)
+' Version 1.1 (RELEASED WOOHOO!)
 
 Imports System.DirectoryServices.ActiveDirectory
 Imports System.Windows.Forms.VisualStyles.VisualStyleElement.Window
 
 Public Class Form1
+    Private voice As Object = CreateObject("SAPI.SpVoice")
     Private currentFile As String = "" ' Logic that remembers what file ur even on gng
     Private Sub Button1_Click(sender As Object, e As EventArgs)
         MessageBox.Show("Hello World!") 'LOL WHY IS TS STILL HERE XDDDD
@@ -55,7 +56,7 @@ Public Class Form1
         End Try
     End Sub
 
-    Private Sub Form1_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+    Private Sub Form1_Load(sender As Object, e As EventArgs) Handles MyBase.Load 'Form1_Load code, i have been looking for this lol
         For Each family As FontFamily In FontFamily.Families
             If family.IsStyleAvailable(FontStyle.Regular) Then
                 cboFont.Items.Add(family.Name)
@@ -63,6 +64,14 @@ Public Class Form1
         Next
         cboSize.Text = "11" 'Default Font Size
         cboFont.Text = "Arial" 'Default Font
+        If Application.IsDarkModeEnabled Then PictureBox1.Image = My.Resources.logo_dark
+        For Each b In Me.Controls.OfType(Of Button)()
+            If Application.IsDarkModeEnabled Then txtContent.BackColor = Color.FromArgb(45, 45, 45)
+            b.FlatStyle = FlatStyle.Flat
+            b.FlatAppearance.BorderSize = 0
+            b.FlatAppearance.BorderColor = Me.BackColor
+            DarkModeToolStripMenuItem.Checked = Application.IsDarkModeEnabled
+        Next
     End Sub
 
     Private Sub Button4_Click(sender As Object, e As EventArgs) Handles AboutToolStripMenuItem.Click 'About button right here
@@ -75,14 +84,14 @@ Public Class Form1
         Dim dialog As New SaveFileDialog()
         dialog.Filter = "Text Files (*.txt)|*.txt|Rich Text (*.rtf)|*.rtf" ' SAVE AS LOGIC FOR SAVE AS/SAVE IN CONTEXT
 
-        If Dialog.ShowDialog() = DialogResult.OK Then
-            If Dialog.FileName.ToLower().EndsWith(".rtf") Then
-                txtContent.SaveFile(Dialog.FileName)
+        If dialog.ShowDialog() = DialogResult.OK Then
+            If dialog.FileName.ToLower().EndsWith(".rtf") Then
+                txtContent.SaveFile(dialog.FileName)
             Else
-                IO.File.WriteAllText(Dialog.FileName, txtContent.Text)
+                IO.File.WriteAllText(dialog.FileName, txtContent.Text)
             End If
             txtContent.Modified = False
-            currentFile = Dialog.FileName
+            currentFile = dialog.FileName
             Me.Text = IO.Path.GetFileName(currentFile) & " - WinNoteNT"
         End If
     End Sub
@@ -264,6 +273,7 @@ Public Class Form1
     Private Sub PrintToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles PrintToolStripMenuItem.Click
         Dim printWindow As New PrintForm()
         printWindow.txtPreview.Rtf = txtContent.Rtf
+        If Application.IsDarkModeEnabled Then printWindow.txtPreview.BackColor = Color.FromArgb(45, 45, 45)
         printWindow.ShowDialog()
     End Sub
 
@@ -306,4 +316,149 @@ Public Class Form1
     <Runtime.InteropServices.DllImport("gdi32.dll", CharSet:=Runtime.InteropServices.CharSet.Unicode)>
     Private Shared Function AddFontResourceEx(path As String, flags As UInteger, reserved As IntPtr) As Integer
     End Function
+
+    Private Sub Button6_Click(sender As Object, e As EventArgs) Handles Button6.Click
+        txtContent.SelectionAlignment = HorizontalAlignment.Center
+    End Sub
+
+    Private Sub Button8_Click(sender As Object, e As EventArgs) Handles Button8.Click
+        txtContent.SelectionAlignment = HorizontalAlignment.Right
+    End Sub
+
+    Private Sub Button7_Click(sender As Object, e As EventArgs) Handles Button7.Click
+        txtContent.SelectionAlignment = HorizontalAlignment.Left
+    End Sub
+
+    Private Sub Button10_Click(sender As Object, e As EventArgs) Handles Button10.Click
+        Dim dialog As New ColorDialog()
+        dialog.Color = Color.Yellow
+
+        If dialog.ShowDialog() = DialogResult.OK Then
+            txtContent.SelectionBackColor = dialog.Color
+        End If
+    End Sub
+
+    Private Sub Button9_Click(sender As Object, e As EventArgs) Handles Button9.Click
+        txtContent.SelectionBullet = Not txtContent.SelectionBullet
+    End Sub
+
+    Private Sub Button11_Click(sender As Object, e As EventArgs) Handles Button11.Click
+        NewFileToolStripMenuItem.PerformClick()
+    End Sub
+
+    Private Sub Button1_Click_3(sender As Object, e As EventArgs) Handles Button1.Click
+        OpenToolStripMenuItem.PerformClick()
+    End Sub
+
+    Private Sub ReadAloudToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles ReadAloudToolStripMenuItem.Click
+        Dim words = txtContent.SelectedText
+        If words = "" Then words = txtContent.Text
+        voice.Speak(words, 3)
+    End Sub
+
+    Private Sub StopReadingToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles StopReadingToolStripMenuItem.Click
+        voice.Speak("", 3)
+    End Sub
+
+    Private Sub FocusModeToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles FocusModeToolStripMenuItem.Click
+        FocusModeToolStripMenuItem.Checked = Not FocusModeToolStripMenuItem.Checked
+        Dim show = Not FocusModeToolStripMenuItem.Checked 'Focus mode button, context menu!
+
+        btnBold.Visible = show
+        lblCount.Visible = show
+        Button11.Visible = show
+        Button1.Visible = show
+        Button3.Visible = show
+        Button2.Visible = show
+        btnItalic.Visible = show
+        btnUnderline.Visible = show
+        Button5.Visible = show
+        btnCopy.Visible = show
+        btnPaste.Visible = show
+        btnCut.Visible = show
+        Button4.Visible = show
+        btnRedo.Visible = show
+        Button10.Visible = show
+        btnZoomIn.Visible = show
+        btnZoomOut.Visible = show
+        Button7.Visible = show
+        Button6.Visible = show
+        Button8.Visible = show
+        Button9.Visible = show
+        PictureBox1.Visible = show
+        Label1.Visible = show
+        cboFont.Visible = show
+        cboSize.Visible = show
+
+        If show Then
+            txtContent.Top = cboFont.Bottom + 6
+            txtContent.Height = PictureBox1.Top - 6 - txtContent.Top
+        Else
+            txtContent.Top = MenuStrip1.Bottom + 3
+            txtContent.Height = ClientSize.Height - txtContent.Top - 12
+        End If
+    End Sub
+
+    Private Sub CodeModeToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles CodeModeToolStripMenuItem.Click
+        CodeModeToolStripMenuItem.Checked = Not CodeModeToolStripMenuItem.Checked
+        Dim coding = CodeModeToolStripMenuItem.Checked
+
+        txtContent.Font = New Font(If(coding, "Consolas", cboFont.Text), CSng(cboSize.Text))
+        txtContent.BackColor = If(Application.IsDarkModeEnabled, Color.FromArgb(45, 45, 45), If(coding, Color.FromArgb(30, 30, 30), Color.White))
+        txtContent.ForeColor = If(Application.IsDarkModeEnabled OrElse coding, Color.Gainsboro, Color.Black)
+        txtContent.WordWrap = Not coding
+        txtContent.AcceptsTab = coding
+        WordWrapToolStripMenuItem.Checked = txtContent.WordWrap
+
+        If coding Then ColorCode()
+
+    End Sub
+    Private Sub ColorCode()
+        Dim Start = txtContent.SelectionStart
+        Dim length = txtContent.SelectionLength
+
+        txtContent.SelectAll()
+        txtContent.SelectionColor = Color.Gainsboro
+
+        Dim keywords = "\b(If|Then|Else|End|Sub|Dim|For|Next|While|Function|Public|Private|Class|As|Integer|Return|To)\b"
+        For Each m As System.Text.RegularExpressions.Match In System.Text.RegularExpressions.Regex.Matches(txtContent.Text, keywords)
+            txtContent.Select(m.Index, m.Length)
+            txtContent.SelectionColor = Color.LightSkyBlue
+        Next
+        txtContent.Select(Start, length)
+        txtContent.SelectionColor = Color.Gainsboro
+    End Sub
+
+    Private Sub txtContent_KeyUp(sender As Object, e As KeyEventArgs) Handles txtContent.KeyUp
+        If Not CodeModeToolStripMenuItem.Checked Then Exit Sub
+        If e.KeyCode = Keys.Space OrElse e.KeyCode = Keys.Enter OrElse (e.Control AndAlso e.KeyCode = Keys.V) Then
+            ColorCode()
+        End If
+    End Sub 'Guess were here for tonight ;) 12/31/2026 11:27 pm
+
+    Private Sub DarkModeToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles DarkModeToolStripMenuItem.Click
+        Dim turningOn As Boolean = Not Application.IsDarkModeEnabled
+        Dim action As String = If(turningOn, "enable", "disable")
+
+        Dim restartButton As New TaskDialogButton("Restart")
+
+        Dim page As New TaskDialogPage() With {
+            .Caption = "Dark Mode",
+            .Text = $"WinNoteNT must be restarted to {action} Dark Mode",
+            .Icon = TaskDialogIcon.Information,
+            .AllowCancel = True
+        }
+
+        page.Buttons.Add(restartButton)
+        page.Buttons.Add(TaskDialogButton.Cancel)
+
+        If TaskDialog.ShowDialog(Me, page) IsNot restartButton Then Return
+
+        Dim settingFile = IO.Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "WinNoteNT_theme.txt")
+        IO.File.WriteAllText(settingFile, If(turningOn, "dark", "light"))
+
+        Application.Restart()
+    End Sub
 End Class
+
+

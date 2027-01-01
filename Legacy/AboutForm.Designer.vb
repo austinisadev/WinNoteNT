@@ -42,9 +42,9 @@ Partial Class AboutForm
         Label2.Font = New Font("Segoe UI Semibold", 11.25F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         Label2.Location = New Point(12, 112)
         Label2.Name = "Label2"
-        Label2.Size = New Size(271, 20)
+        Label2.Size = New Size(269, 20)
         Label2.TabIndex = 8
-        Label2.Text = "WinNoteNT 1.0 for Microsoft Windows"
+        Label2.Text = "WinNoteNT 1.1 for Microsoft Windows"
         ' 
         ' Label3
         ' 

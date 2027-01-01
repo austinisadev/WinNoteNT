@@ -24,6 +24,16 @@ Namespace My
     ' End Sub
 
     Partial Friend Class MyApplication
+        Private Sub MyApplication_ApplyApplicationDefaults(sender As Object, e As ApplyApplicationDefaultsEventArgs) Handles Me.ApplyApplicationDefaults
+            Dim settingFile = IO.Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "WinNoteNT_theme.txt")
 
+            If Not IO.File.Exists(settingFile) Then
+                e.ColorMode = SystemColorMode.System
+            ElseIf IO.File.ReadAllText(settingFile) = "dark" Then
+                e.ColorMode = SystemColorMode.Dark
+            Else
+                e.ColorMode = SystemColorMode.Classic
+            End If
+        End Sub
     End Class
 End Namespace

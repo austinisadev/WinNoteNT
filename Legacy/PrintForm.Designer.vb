@@ -23,7 +23,6 @@ Partial Class PrintForm
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
         Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(PrintForm))
-        PictureBox1 = New PictureBox()
         txtPreview = New RichTextBox()
         Label2 = New Label()
         btnPrint = New Button()
@@ -33,20 +32,10 @@ Partial Class PrintForm
         cboPrinter = New ComboBox()
         numCopies = New NumericUpDown()
         chkLandscape = New CheckBox()
-        CType(PictureBox1, ComponentModel.ISupportInitialize).BeginInit()
+        PictureBox1 = New PictureBox()
         CType(numCopies, ComponentModel.ISupportInitialize).BeginInit()
+        CType(PictureBox1, ComponentModel.ISupportInitialize).BeginInit()
         SuspendLayout()
-        ' 
-        ' PictureBox1
-        ' 
-        PictureBox1.Anchor = AnchorStyles.Bottom Or AnchorStyles.Left
-        PictureBox1.Image = CType(resources.GetObject("PictureBox1.Image"), Image)
-        PictureBox1.Location = New Point(12, 319)
-        PictureBox1.Name = "PictureBox1"
-        PictureBox1.Size = New Size(202, 53)
-        PictureBox1.SizeMode = PictureBoxSizeMode.Zoom
-        PictureBox1.TabIndex = 21
-        PictureBox1.TabStop = False
         ' 
         ' txtPreview
         ' 
@@ -125,9 +114,20 @@ Partial Class PrintForm
         chkLandscape.Text = "Landscape"
         chkLandscape.UseVisualStyleBackColor = True
         ' 
+        ' PictureBox1
+        ' 
+        PictureBox1.Anchor = AnchorStyles.Bottom Or AnchorStyles.Left
+        PictureBox1.Image = CType(resources.GetObject("PictureBox1.Image"), Image)
+        PictureBox1.Location = New Point(12, 319)
+        PictureBox1.Name = "PictureBox1"
+        PictureBox1.Size = New Size(74, 53)
+        PictureBox1.SizeMode = PictureBoxSizeMode.Zoom
+        PictureBox1.TabIndex = 21
+        PictureBox1.TabStop = False
+        ' 
         ' PrintForm
         ' 
-        AutoScaleDimensions = New SizeF(7F, 15F)
+        AutoScaleDimensions = New SizeF(7.0F, 15.0F)
         AutoScaleMode = AutoScaleMode.Font
         ClientSize = New Size(518, 375)
         Controls.Add(chkLandscape)
@@ -141,13 +141,11 @@ Partial Class PrintForm
         Icon = CType(resources.GetObject("$this.Icon"), Icon)
         Name = "PrintForm"
         Text = "WinNoteNT - Print File"
-        CType(PictureBox1, ComponentModel.ISupportInitialize).EndInit()
         CType(numCopies, ComponentModel.ISupportInitialize).EndInit()
+        CType(PictureBox1, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
         PerformLayout()
     End Sub
-
-    Friend WithEvents PictureBox1 As PictureBox
     Friend WithEvents txtPreview As RichTextBox
     Friend WithEvents Label2 As Label
     Friend WithEvents Button1 As Button
@@ -158,4 +156,5 @@ Partial Class PrintForm
     Friend WithEvents cboPrinter As ComboBox
     Friend WithEvents numCopies As NumericUpDown
     Friend WithEvents chkLandscape As CheckBox
+    Friend WithEvents PictureBox1 As PictureBox
 End Class
