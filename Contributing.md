@@ -1,6 +1,6 @@
 # Contributing to WinNoteNT
 
-Thanks for wanting to contribute to the WinNoteNT project.
+Thanks for wanting to contribute to the WinNoteNT project!
 
 ## Credits
 WinNoteNT was created by [AustinTechNT](https://github.com/austinisadev) and is maintained with the WinNoteNT Team.
