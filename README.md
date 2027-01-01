@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" alt="winnotentlogo" src="https://github.com/user-attachments/assets/14a467e5-68e6-44e8-9d02-0a7a962dae06" />
+  <img width="607" alt="winnotentlogo small" src="https://github.com/user-attachments/assets/7e922b25-00b3-42c7-bb00-b434821f5b5c" />
 </p>
 
 ---
