@@ -14,6 +14,10 @@ A simple, lightweight text editor for Microsoft Windows with a familiar interfac
 * Simple, easy-to-use interface!
 * (.RTF) Support to save formatting!
 * File printing!
+* Read Aloud
+* Code editing mode!
+* Dark Mode!
+* Emoji Input (OLD EMOJIS)
 
 ## Version
 **WinNoteNT:** 1.1 (Release)
