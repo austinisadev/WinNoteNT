@@ -29,8 +29,9 @@ A simple, lightweight text editor for Microsoft Windows with a familiar interfac
 **WinNoteNT:** 1.1 (Release)
 
 ## Screenshot
-<img width="1088" height="750" alt="image" src="https://github.com/user-attachments/assets/f990a480-8fbf-44c0-ae1a-ad66b390e935" />
+<img width="1088" height="750" alt="image" src="https://github.com/user-attachments/assets/8fce2b9e-6192-43b5-b895-e00dde6140c3" />
 
+<img width="359" height="332" alt="image" src="https://github.com/user-attachments/assets/2a42e8d0-d4c7-473d-9128-221ea114860c" />
 
 ## Installation
 Download the latest version from the Releases page and run `WinNoteNT`.
