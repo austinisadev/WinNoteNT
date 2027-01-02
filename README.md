@@ -1,6 +1,7 @@
 <p align="center">
-  <img width="607" alt="winnotentlogo small" src="https://github.com/user-attachments/assets/7e922b25-00b3-42c7-bb00-b434821f5b5c" />
+  <img src="https://github.com/user-attachments/assets/76e02ade-6c46-499d-bb54-0cd32ff9ea9b" alt="image" width="953" style="max-width: 100%; height: auto;" />
 </p>
+
 
 ---
 
